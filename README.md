@@ -2,6 +2,10 @@
 
 **Kurum içinde (on-prem) çalışan, dokümandan ve toplantıdan görev çıkaran, kişi öneren ve liderin onayıyla dağıtan asistan.**
 
+**Engineering review in English:** [Architecture decisions, evidence, and local demo path](docs/ENGINEERING_REVIEW.md)
+
+**Hızlı inceleme:** [Demo](#demo) · [Mimari](#mimari) · [Değerlendirme](#sonuçlar) · [Bilinen sınırlar](#bilinen-sınırlar)
+
 ## Problem
 
 Kurumlar toplantı notlarını, şartnameleri ve e-postaları ChatGPT gibi kapalı modellere API ile gönderemiyor: veri kurum dışına çıkar. Sonuç olarak "kim neyi yapacak" işi hâlâ elle yapılıyor, toplantıda söylenen işler kayboluyor, personel "bana ne verildi?" sorusunu e-posta arşivinde arıyor.
@@ -14,7 +18,7 @@ Kurumlar toplantı notlarını, şartnameleri ve e-postaları ChatGPT gibi kapal
 | **Personel** | Sohbetten "bugün bana ne verildi?", "benimle ne paylaşıldı?" diye sorar; görevini dokümandaki cümlesiyle birlikte görür. |
 | **Toplantı** | Herkes kendi mikrofonunu kaydeder (konuşmacı kesin) → CPU'da Türkçe döküm → rapor → "ben bakarım" diyen kişiye görev önerisi. |
 
-Hiçbir aşamada dış API yok: modeller, veritabanı ve arayüz kurumun sunucusunda, **GPU'suz** çalışır.
+Çalışma sırasında modeller, veritabanı ve arayüz kurum içinde **GPU'suz** çalışabilir. İlk kurulum ve model indirme aşaması ağ erişimi gerektirebilir.
 
 ## Mimari
 
